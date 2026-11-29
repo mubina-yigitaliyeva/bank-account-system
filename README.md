@@ -74,9 +74,13 @@ These files are generated from application data and should not be committed with
 
 ## Team Contributions
 
-- **Mubina:** User hierarchy, AuthenticationSystem, menu implementation, and system architecture.
-- **Mukhsinjon:** Account hierarchy, BankSystem, FileStorage, and system integration.
-- **Asror:** Account operations, savings/checking account concepts, and UML presentation.
-- **Mukhammad Ali:** Customer, Admin, and BankStaff class analysis, user roles, and UML presentation.
+| Member | Assigned Classes | Key Responsibilities & Topics |
+| :--- | :--- | :--- |
+| **Mubina** | `BankSystem`, `Bank` | System architecture, main workflow, account opening, and class coordination |
+| **Asror** | `Account`, `SavingsAccount`, `CheckingAccount` | Abstract base class design, polymorphism, savings vs. checking behavior, interest, fees, and overdraft rules |
+| **Mukhammad Ali** | `Customer`, `Admin`, `BankStaff` | User roles, customer account ownership, admin bank approval, and staff access by bank ID |
+| **Mukhsinjon** | `FileStorage`, `Exceptions` | File persistence (`save`/`load`), object reconstruction, custom exceptions, validation, and load safety |
+
+**Presentation Order:** Mubina → Asror → Mukhammad Ali → Mukhsinjon
 
 > **Note:** This is a university demonstration project, not production banking software.
