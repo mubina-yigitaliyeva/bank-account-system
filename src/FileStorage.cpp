@@ -155,11 +155,14 @@ void FileStorage::load(BankSystem& system) {
     string allData;
     
     for (ifstream* file : files) {
-        string row;
-        while (getline(*file, row)) allData += row + "\n";
-        if (!file->eof() && file->fail())
-            throw BankingException("Could not read saved data file.");
+    string row;
+    while (getline(*file, row)) {
+        if (!row.empty() && row.back() == '\r') row.pop_back();
+        allData += row + "\n";
     }
+    if (!file->eof() && file->fail())
+        throw BankingException("Could not read saved data file.");
+}
     if (allData.find_first_not_of(" \t\r\n") == string::npos) return;
     istringstream in(allData);
 
