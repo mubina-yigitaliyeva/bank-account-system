@@ -5,6 +5,7 @@ A C++17 console-based banking system developed for an Object-Oriented Programmin
 ## UML Class Diagram
 
 ![Bank Account System UML](docs/uml-diagram.png)
+![Team-responsibilities](docs/team_responsibilities.png)
 
 ## Features
 
@@ -74,12 +75,12 @@ These files are generated from application data and should not be committed with
 
 ## Team Contributions
 
-| Member | Assigned Classes | Key Responsibilities & Topics |
-| :--- | :--- | :--- |
-| **Mubina** | `BankSystem`, `Bank` | System architecture, main workflow, account opening, and class coordination |
-| **Asror** | `Account`, `SavingsAccount`, `CheckingAccount` | Abstract base class design, polymorphism, savings vs. checking behavior, interest, fees, and overdraft rules |
-| **Mukhammad Ali** | `Customer`, `Admin`, `BankStaff` | User roles, customer account ownership, admin bank approval, and staff access by bank ID |
-| **Mukhsinjon** | `FileStorage`, `Exceptions` | File persistence (`save`/`load`), object reconstruction, custom exceptions, validation, and load safety |
+| Member            | Assigned Classes                               | Key Responsibilities & Topics                                                                                |
+| :---------------- | :--------------------------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| **Mubina**        | `BankSystem`, `Bank`                           | System architecture, main workflow, account opening, and class coordination                                  |
+| **Asror**         | `Account`, `SavingsAccount`, `CheckingAccount` | Abstract base class design, polymorphism, savings vs. checking behavior, interest, fees, and overdraft rules |
+| **Mukhammad Ali** | `Customer`, `Admin`, `BankStaff`               | User roles, customer account ownership, admin bank approval, and staff access by bank ID                     |
+| **Mukhsinjon**    | `FileStorage`, `Exceptions`                    | File persistence (`save`/`load`), object reconstruction, custom exceptions, validation, and load safety      |
 
 **Presentation Order:** Mubina → Asror → Mukhammad Ali → Mukhsinjon
 
