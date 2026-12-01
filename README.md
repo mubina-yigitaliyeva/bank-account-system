@@ -5,7 +5,7 @@ A C++17 console-based banking system developed for an Object-Oriented Programmin
 ## UML Class Diagram
 
 ![Bank Account System UML](docs/uml-diagram.png)
-![Team-responsibilities](docs/team_responsibilities.png)
+![Team-responsibilities](docs/team_responsibilities.jpg)
 
 ## Features
 
